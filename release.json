@@ -13,6 +13,14 @@
       "md5": "1815693ffb50c84d079be0a48f4acb14",
       "download_url": "https://github.com/Entrust7375/trustmebro/releases/download/v1.5/app-release.apk"
     },
+    "latest": false
+  },
+  "v1.5.1": {
+    "tag": "v1.5.1",
+    "apk": {
+      "md5": "dde2451055f66d901899b559dc9c0070",
+      "download_url": "https://github.com/Entrust7375/trustmebro/releases/download/v1.5.1/app-release.apk"
+    },
     "latest": true
   }
 }
